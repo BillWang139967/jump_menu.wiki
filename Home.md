@@ -5,4 +5,4 @@ curl -o jump_menu.zip https://codeload.github.com/BillWang139967/jump_menu/zip/m
 unzip jump_menu.zip
 cd jump_menu-master
 sh install.sh
-···
+```
